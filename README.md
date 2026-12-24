@@ -155,12 +155,6 @@ August 2023 – 2027 (Expected)
 - Database Management Systems
 - Modern Application Development I
 
-### Jnana Sweekar PU College — Bengaluru
-
-Higher Secondary Education (Class XII)
-
-2021 – 2023
-
 ---
 
 ## GitHub Analytics
