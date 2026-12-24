@@ -72,6 +72,8 @@ A three-role web application for managing viva and practical examination schedul
 
 **Technologies:** Python · Flask · Flask-SQLAlchemy · SQLite · Jinja2 · Bootstrap · Flask-Login
 
+[Explore the Examination Management Portal repository](https://github.com/aash1sh-code/Exam-management-portal-app)
+
 ---
 
 ### 03 / NTRU-Style Polynomial Inversion for Lattice-Based Cryptography
@@ -155,7 +157,8 @@ August 2023 – 2027 (Expected)
 
 ### Jnana Sweekar PU College — Bengaluru
 
-Higher Secondary Education (Class XII)  
+Higher Secondary Education (Class XII)
+
 2021 – 2023
 
 ---
@@ -177,7 +180,6 @@ Higher Secondary Education (Class XII)
 - Hardware-software co-design.
 
 ---
-
 
 ## Connect
 
