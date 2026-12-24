@@ -165,13 +165,12 @@ August 2023 – 2027 (Expected)
 
 ---
 
-## Currently Exploring
+## Areas of Interest
 
-- Lightweight cryptographic architectures and hardware implementation trade-offs.
-- FPGA synthesis, RTL optimisation and digital system architecture.
-- Lattice-based cryptography and polynomial arithmetic.
-- Autonomous navigation and embedded robotics.
-- Hardware-software co-design.
+- **RF Chip Design:** Radio-frequency integrated circuits, RF architectures and semiconductor design.
+- **Machine Learning:** ML algorithms, model development and practical applications of machine learning.
+- **FPGA & Side-Channel Analysis:** FPGA-based hardware design, RTL optimisation, hardware security and side-channel analysis.
+- **UAVs & Autonomous Systems:** Drone development, PX4, ROS 2, autonomous navigation and path-planning algorithms.
 
 ---
 
