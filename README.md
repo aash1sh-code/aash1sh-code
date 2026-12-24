@@ -14,16 +14,7 @@ I'm an Electronics and Communication Engineering undergraduate at **PES Universi
 
 My technical interests span lightweight cryptography, FPGA architecture, embedded systems, machine learning and autonomous robotics. I enjoy working across the software-hardware boundary, translating mathematical and computational concepts into practical implementations.
 
-## Research Interests
-
-- Lightweight Cryptography and Hardware Security
-- FPGA Architecture and RTL Design
-- Lattice-Based Cryptography
-- Machine Learning and Data Science
-- Autonomous Robotics and Navigation
-- Embedded Systems and Hardware-Software Co-design
-
----
+--
 
 ## Featured Projects
 
